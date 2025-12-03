@@ -1,0 +1,2238 @@
+/* Home page主页 */
+
+position: relative;
+width: 375px;
+height: 812px;
+overflow-y: scroll;
+
+background: #FFFFFF;
+
+
+/* 背景色 */
+
+position: absolute;
+width: 368.44px;
+height: 236.25px;
+left: -25.2px;
+top: -19.61px;
+
+
+
+/* Ellipse 9 */
+
+position: absolute;
+width: 173.36px;
+height: 127.03px;
+left: -25.2px;
+top: -19.61px;
+
+background: #B4F2E1;
+filter: blur(50px);
+
+
+/* Ellipse 10 */
+
+position: absolute;
+width: 86.9px;
+height: 86.9px;
+left: -11.45px;
+top: 122.5px;
+
+background: #FA9191;
+filter: blur(50px);
+
+
+/* Ellipse 11 */
+
+position: absolute;
+width: 109.22px;
+height: 109.22px;
+left: 234.01px;
+top: 107.42px;
+
+background: #FFE9C5;
+filter: blur(45px);
+
+
+/* Ellipse 12 */
+
+position: absolute;
+width: 86.9px;
+height: 86.9px;
+left: 147.11px;
+top: 91.03px;
+
+background: #FFE9C5;
+filter: blur(45px);
+
+
+/* 返回框 */
+
+position: absolute;
+width: 339px;
+height: 25px;
+left: 16px;
+top: 23px;
+
+
+
+/* GAFA */
+
+position: absolute;
+width: 44px;
+height: 20px;
+left: 295px;
+top: 5px;
+
+font-family: 'Jersey 20';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 20px;
+/* identical to box height, or 83% */
+
+color: #000000;
+
+
+
+/* arrow-down */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 8px;
+top: 1px;
+
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* Group 4 */
+
+position: absolute;
+width: 14px;
+height: 18.29px;
+left: 2.86px;
+top: 5px;
+
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.9%;
+right: 88.1%;
+top: 50%;
+bottom: -26.19%;
+
+border: 3px solid #000000;
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.9%;
+right: 29.76%;
+top: 20.83%;
+bottom: 50%;
+
+border: 3px solid #000000;
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* Three Class Three Class Spiritual Research Institute */
+
+position: absolute;
+width: 327px;
+height: 62px;
+left: 27px;
+top: 156px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 300;
+font-size: 24px;
+line-height: 130%;
+/* or 31px */
+
+color: #000000;
+
+
+
+/* design research */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+gap: 8px;
+
+position: absolute;
+width: 139px;
+height: 32px;
+left: 19px;
+top: 59px;
+
+background: #FFFFFF;
+/* DS Small */
+box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.15);
+border-radius: 100px;
+
+
+/* design research */
+
+width: 107px;
+height: 13px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 13px;
+line-height: 100%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* identification */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 110px;
+
+position: absolute;
+width: 120px;
+height: 32px;
+left: 19px;
+top: 97px;
+
+
+
+/* Frame 1460 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 120px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1459 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+gap: 8px;
+
+width: 120px;
+height: 32px;
+
+background: #FFFFFF;
+/* DS Small */
+box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.15);
+border-radius: 100px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Identification */
+
+width: 88px;
+height: 13px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 13px;
+line-height: 100%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* 向下滑动 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 113px;
+height: 20px;
+left: 238px;
+top: 462px;
+
+
+
+/* 向下滑动查看其他 */
+
+width: 88px;
+height: 20px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 20px;
+/* identical to box height, or 182% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* ｉｃｏｎｓ */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Ellipse 4 */
+
+position: absolute;
+width: 16px;
+height: 16px;
+left: 96.5px;
+top: 2px;
+
+/* grey/900 */
+background: #1A202C;
+
+
+/* chevron-left */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: 100.5px;
+top: 6px;
+
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 25%;
+bottom: 25%;
+
+/* White */
+border: 1px solid #FFFFFF;
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+
+/* 向左滑动 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 113px;
+height: 20px;
+left: 237px;
+top: 261px;
+
+
+
+/* 向左滑动查看其他 */
+
+width: 88px;
+height: 20px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 20px;
+/* identical to box height, or 182% */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* ｉｃｏｎ */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Ellipse 4 */
+
+position: absolute;
+width: 16px;
+height: 16px;
+left: 96.5px;
+top: 2px;
+
+/* grey/900 */
+background: #1A202C;
+
+
+/* chevron-left */
+
+position: absolute;
+width: 8px;
+height: 8px;
+left: 100.5px;
+top: 6px;
+
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 25%;
+bottom: 25%;
+
+/* White */
+border: 1px solid #FFFFFF;
+transform: matrix(-1, 0, 0, 1, 0, 0);
+
+
+/* 你想去哪? */
+
+position: absolute;
+width: 78px;
+height: 20px;
+left: 32px;
+top: 259px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 17px;
+line-height: 20px;
+/* identical to box height, or 118% */
+
+color: #0A0908;
+
+
+
+/* 猜你想去 */
+
+position: absolute;
+width: 68px;
+height: 20px;
+left: 21px;
+top: 462px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 17px;
+line-height: 20px;
+/* identical to box height, or 118% */
+
+color: #0A0908;
+
+
+
+/* Frame 3 */
+
+position: absolute;
+width: 101px;
+height: 138px;
+left: 26px;
+top: 302px;
+
+background: #FFFFFF;
+/* s1 */
+box-shadow: 0px 3px 13px rgba(74, 85, 104, 0.15);
+border-radius: 16px;
+
+
+/* Group 24 */
+
+position: absolute;
+width: 42px;
+height: 34px;
+left: 30px;
+top: 83px;
+
+
+
+/* Frame 4 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+position: absolute;
+width: 42px;
+height: 34px;
+left: 30px;
+top: 83px;
+
+
+
+/* Buliding */
+
+width: 42px;
+height: 13px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 13px;
+text-align: center;
+
+color: #6C6B6B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* A栋 */
+
+width: 21px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+text-align: center;
+
+color: #0A0908;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 217 */
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 30px;
+top: 23px;
+
+background: #E5F89E;
+border-radius: 32.5px;
+
+
+/* A */
+
+position: absolute;
+width: 17px;
+height: 30px;
+left: 42px;
+top: 28px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 124%;
+/* identical to box height, or 30px */
+
+color: #FFFFFF;
+
+border: 2px solid #94B325;
+
+
+/* Frame 4 */
+
+position: absolute;
+width: 101px;
+height: 138px;
+left: 139px;
+top: 302px;
+
+/* White */
+background: #FFFFFF;
+/* s1 */
+box-shadow: 0px 3px 13px rgba(74, 85, 104, 0.15);
+border-radius: 16px;
+
+
+/* Rectangle 218 */
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 30px;
+top: 24px;
+
+background: #FFC2C3;
+border-radius: 32.5px;
+
+
+/* B */
+
+position: absolute;
+width: 16px;
+height: 30px;
+left: 43px;
+top: 29px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 124%;
+/* identical to box height, or 30px */
+
+color: #FFFFFF;
+
+border: 2px solid #FF8385;
+
+
+/* Buliding */
+
+position: absolute;
+width: 42px;
+height: 13px;
+left: 29px;
+top: 82px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 13px;
+text-align: center;
+
+color: #6C6B6B;
+
+
+
+/* B栋 */
+
+position: absolute;
+width: 20px;
+height: 15px;
+left: 40px;
+top: 101px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+text-align: center;
+
+color: #0A0908;
+
+
+
+/* Frame 5 */
+
+position: absolute;
+width: 101px;
+height: 138px;
+left: 252px;
+top: 302px;
+
+background: #FFFFFF;
+/* s1 */
+box-shadow: 0px 3px 13px rgba(74, 85, 104, 0.15);
+border-radius: 16px;
+
+
+/* Rectangle 219 */
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 30px;
+top: 24px;
+
+background: #FFCCD9;
+border-radius: 32.5px;
+
+
+/* C */
+
+position: absolute;
+width: 17px;
+height: 25px;
+left: 42px;
+top: 29px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 124%;
+/* or 30px */
+
+color: #FFFFFF;
+
+border: 2px solid #FF89A6;
+
+
+/* Buliding */
+
+position: absolute;
+width: 42px;
+height: 13px;
+left: 29px;
+top: 83px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 13px;
+text-align: center;
+
+color: #6C6B6B;
+
+
+
+/* C栋 */
+
+position: absolute;
+width: 21px;
+height: 15px;
+left: 40px;
+top: 102px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+text-align: center;
+
+color: #0A0908;
+
+
+
+/* Frame 3 */
+
+position: absolute;
+width: 101px;
+height: 138px;
+left: 368px;
+top: 302px;
+
+background: #FFFFFF;
+/* s1 */
+box-shadow: 0px 3px 13px rgba(74, 85, 104, 0.15);
+border-radius: 16px;
+
+
+/* Group 24 */
+
+position: absolute;
+width: 42px;
+height: 34px;
+left: 30px;
+top: 83px;
+
+
+
+/* Frame 4 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+position: absolute;
+width: 42px;
+height: 34px;
+left: 30px;
+top: 83px;
+
+
+
+/* Buliding */
+
+width: 42px;
+height: 13px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 13px;
+text-align: center;
+
+color: #6C6B6B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* D栋 */
+
+width: 21px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+text-align: center;
+
+color: #0A0908;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 217 */
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 30px;
+top: 23px;
+
+background: #DBC0FF;
+border-radius: 32.5px;
+
+
+/* D */
+
+position: absolute;
+width: 18px;
+height: 30px;
+left: 42px;
+top: 28px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 124%;
+/* identical to box height, or 30px */
+
+color: #FFFFFF;
+
+border: 2px solid #C294FF;
+
+
+/* Frame 4 */
+
+position: absolute;
+width: 101px;
+height: 138px;
+left: 481px;
+top: 302px;
+
+/* White */
+background: #FFFFFF;
+/* s1 */
+box-shadow: 0px 3px 13px rgba(74, 85, 104, 0.15);
+border-radius: 16px;
+
+
+/* Rectangle 218 */
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 30px;
+top: 24px;
+
+background: #C9F0FF;
+border-radius: 32.5px;
+
+
+/* E */
+
+position: absolute;
+width: 15px;
+height: 30px;
+left: 43px;
+top: 29px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 124%;
+/* identical to box height, or 30px */
+
+color: #FFFFFF;
+
+border: 2px solid #7ADAFF;
+
+
+/* Buliding */
+
+position: absolute;
+width: 42px;
+height: 13px;
+left: 29px;
+top: 82px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 13px;
+text-align: center;
+
+color: #6C6B6B;
+
+
+
+/* E栋 */
+
+position: absolute;
+width: 20px;
+height: 15px;
+left: 40px;
+top: 101px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+text-align: center;
+
+color: #0A0908;
+
+
+
+/* Frame 5 */
+
+position: absolute;
+width: 101px;
+height: 138px;
+left: 594px;
+top: 302px;
+
+background: #FFFFFF;
+/* s1 */
+box-shadow: 0px 3px 13px rgba(74, 85, 104, 0.15);
+border-radius: 16px;
+
+
+/* Rectangle 219 */
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 30px;
+top: 24px;
+
+background: #FFDCC3;
+border-radius: 32.5px;
+
+
+/* F */
+
+position: absolute;
+width: 17px;
+height: 25px;
+left: 42px;
+top: 29px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 124%;
+/* or 30px */
+
+color: #FFFFFF;
+
+border: 2px solid #FFB784;
+
+
+/* Buliding */
+
+position: absolute;
+width: 42px;
+height: 13px;
+left: 29px;
+top: 83px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 13px;
+text-align: center;
+
+color: #6C6B6B;
+
+
+
+/* F栋 */
+
+position: absolute;
+width: 20px;
+height: 15px;
+left: 40px;
+top: 102px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+text-align: center;
+
+color: #0A0908;
+
+
+
+/* Frame 3 */
+
+position: absolute;
+width: 101px;
+height: 138px;
+left: 710px;
+top: 302px;
+
+background: #FFFFFF;
+/* s1 */
+box-shadow: 0px 3px 13px rgba(74, 85, 104, 0.15);
+border-radius: 16px;
+
+
+/* Group 24 */
+
+position: absolute;
+width: 42px;
+height: 34px;
+left: 30px;
+top: 83px;
+
+
+
+/* Frame 4 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 6px;
+
+position: absolute;
+width: 42px;
+height: 34px;
+left: 30px;
+top: 83px;
+
+
+
+/* Buliding */
+
+width: 42px;
+height: 13px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 13px;
+text-align: center;
+
+color: #6C6B6B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* J栋 */
+
+width: 19px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+text-align: center;
+
+color: #0A0908;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 217 */
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 30px;
+top: 23px;
+
+background: #B4F2E1;
+border-radius: 32.5px;
+
+
+/* J */
+
+position: absolute;
+width: 14px;
+height: 30px;
+left: 42px;
+top: 28px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 124%;
+/* identical to box height, or 30px */
+
+color: #FFFFFF;
+
+border: 2px solid #3BC8A1;
+
+
+/* Frame 4 */
+
+position: absolute;
+width: 101px;
+height: 138px;
+left: 823px;
+top: 302px;
+
+/* White */
+background: #FFFFFF;
+/* s1 */
+box-shadow: 0px 3px 13px rgba(74, 85, 104, 0.15);
+border-radius: 16px;
+
+
+/* Rectangle 218 */
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 30px;
+top: 24px;
+
+background: #FFFDBA;
+border-radius: 32.5px;
+
+
+/* Y */
+
+position: absolute;
+width: 16px;
+height: 30px;
+left: 43px;
+top: 29px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 124%;
+/* identical to box height, or 30px */
+
+color: #FFFFFF;
+
+border: 2px solid #EAE30B;
+
+
+/* Buliding */
+
+position: absolute;
+width: 42px;
+height: 13px;
+left: 29px;
+top: 82px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 13px;
+text-align: center;
+
+color: #6C6B6B;
+
+
+
+/* Y栋 */
+
+position: absolute;
+width: 21px;
+height: 15px;
+left: 40px;
+top: 101px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+text-align: center;
+
+color: #0A0908;
+
+
+
+/* 猜你想去 */
+
+position: absolute;
+width: 330px;
+height: 568px;
+left: 20px;
+top: 500px;
+overflow-y: scroll;
+
+
+
+/* 猜你想去？ */
+
+position: absolute;
+width: 330px;
+height: 378px;
+left: 0px;
+top: 0px;
+
+
+
+/* 铜版画实验室 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 189px;
+
+
+
+/* F１－０２ */
+
+position: absolute;
+width: 60px;
+height: 20px;
+left: 261px;
+top: 204px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 13px;
+line-height: 20px;
+/* identical to box height, or 154% */
+text-align: right;
+
+color: #0A0908;
+
+
+
+/* Etching　Lab */
+
+position: absolute;
+width: 70px;
+height: 20px;
+left: 61px;
+top: 219px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 20px;
+/* identical to box height, or 182% */
+text-align: right;
+
+color: #3B3A39;
+
+
+
+/* Rectangle 234 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 189px;
+
+background: rgba(217, 217, 217, 0.05);
+border-radius: 28px;
+
+
+/* 铜版画实验室 */
+
+position: absolute;
+width: 90px;
+height: 20px;
+left: 62px;
+top: 204px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 20px;
+/* identical to box height, or 133% */
+
+color: #0A0908;
+
+
+
+/* Rectangle 9 */
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 0px;
+top: 197px;
+
+background: #0A0908;
+border-radius: 32.5px;
+
+
+/* 铜 */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 209px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+border: 1px solid #FFFFFF;
+
+
+/* Glass　Art　Laboratory　And　Kiln　Area */
+
+position: absolute;
+width: 221px;
+height: 20px;
+left: 62px;
+top: 284px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 20px;
+/* identical to box height, or 182% */
+text-align: right;
+
+color: #3B3A39;
+
+
+
+/* 玻璃艺术实验室 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 256px;
+
+
+
+/* Rectangle 10 */
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 0px;
+top: 260px;
+
+background: #0A0908;
+border-radius: 32.5px;
+
+
+/* Y０－０２ */
+
+position: absolute;
+width: 62px;
+height: 20px;
+left: 260px;
+top: 269px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 13px;
+line-height: 20px;
+/* identical to box height, or 154% */
+text-align: right;
+
+color: #0A0908;
+
+
+
+/* 玻璃艺术实验室窑区 */
+
+position: absolute;
+width: 135px;
+height: 20px;
+left: 62px;
+top: 269px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 20px;
+/* identical to box height, or 133% */
+
+color: #0A0908;
+
+
+
+/* Rectangle 235 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 256px;
+
+background: rgba(217, 217, 217, 0.05);
+border-radius: 28px;
+
+
+/* 璃 */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 274px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+border: 1px solid #FFFFFF;
+
+
+/* 当代木雕实验室 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 322px;
+
+
+
+/* Rectangle 236 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 322px;
+
+background: rgba(217, 217, 217, 0.05);
+border-radius: 28px;
+
+
+/* C１－０３ */
+
+position: absolute;
+width: 62px;
+height: 20px;
+left: 262px;
+top: 330px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 13px;
+line-height: 20px;
+/* identical to box height, or 154% */
+text-align: right;
+
+color: #0A0908;
+
+
+
+/* 当代木雕实验室 */
+
+position: absolute;
+width: 105px;
+height: 20px;
+left: 62px;
+top: 330px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 20px;
+/* identical to box height, or 133% */
+
+color: #0A0908;
+
+
+
+/* Contempoary　Wood　Carving　Lab */
+
+position: absolute;
+width: 194px;
+height: 20px;
+left: 62px;
+top: 347px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 20px;
+/* identical to box height, or 182% */
+text-align: right;
+
+color: #3B3A39;
+
+
+
+/* Rectangle 11 */
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 0px;
+top: 323px;
+
+background: #0A0908;
+border-radius: 32.5px;
+
+
+/* 木 */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 335px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+border: 1px solid #FFFFFF;
+
+
+/* 铜版画实验室 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 0px;
+
+
+
+/* F１－０２ */
+
+position: absolute;
+width: 60px;
+height: 20px;
+left: 261px;
+top: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 13px;
+line-height: 20px;
+/* identical to box height, or 154% */
+text-align: right;
+
+color: #0A0908;
+
+
+
+/* Etching　Lab */
+
+position: absolute;
+width: 70px;
+height: 20px;
+left: 61px;
+top: 30px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 20px;
+/* identical to box height, or 182% */
+text-align: right;
+
+color: #3B3A39;
+
+
+
+/* Rectangle 234 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 0px;
+
+background: rgba(217, 217, 217, 0.05);
+border-radius: 28px;
+
+
+/* 铜版画实验室 */
+
+position: absolute;
+width: 90px;
+height: 20px;
+left: 62px;
+top: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 20px;
+/* identical to box height, or 133% */
+
+color: #0A0908;
+
+
+
+/* Rectangle 9 */
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 0px;
+top: 8px;
+
+background: #0A0908;
+border-radius: 32.5px;
+
+
+/* 铜 */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 20px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+border: 1px solid #FFFFFF;
+
+
+/* Glass　Art　Laboratory　And　Kiln　Area */
+
+position: absolute;
+width: 221px;
+height: 20px;
+left: 62px;
+top: 95px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 20px;
+/* identical to box height, or 182% */
+text-align: right;
+
+color: #3B3A39;
+
+
+
+/* 玻璃艺术实验室 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 67px;
+
+
+
+/* Rectangle 10 */
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 0px;
+top: 71px;
+
+background: #0A0908;
+border-radius: 32.5px;
+
+
+/* Y０－０２ */
+
+position: absolute;
+width: 62px;
+height: 20px;
+left: 260px;
+top: 80px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 13px;
+line-height: 20px;
+/* identical to box height, or 154% */
+text-align: right;
+
+color: #0A0908;
+
+
+
+/* 玻璃艺术实验室窑区 */
+
+position: absolute;
+width: 135px;
+height: 20px;
+left: 62px;
+top: 80px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 20px;
+/* identical to box height, or 133% */
+
+color: #0A0908;
+
+
+
+/* Rectangle 235 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 67px;
+
+background: rgba(217, 217, 217, 0.05);
+border-radius: 28px;
+
+
+/* 璃 */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 85px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+border: 1px solid #FFFFFF;
+
+
+/* 当代木雕实验室 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 133px;
+
+
+
+/* Rectangle 236 */
+
+position: absolute;
+width: 330px;
+height: 56px;
+left: 0px;
+top: 133px;
+
+background: rgba(217, 217, 217, 0.05);
+border-radius: 28px;
+
+
+/* C１－０３ */
+
+position: absolute;
+width: 62px;
+height: 20px;
+left: 262px;
+top: 141px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 13px;
+line-height: 20px;
+/* identical to box height, or 154% */
+text-align: right;
+
+color: #0A0908;
+
+
+
+/* 当代木雕实验室 */
+
+position: absolute;
+width: 105px;
+height: 20px;
+left: 62px;
+top: 141px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 15px;
+line-height: 20px;
+/* identical to box height, or 133% */
+
+color: #0A0908;
+
+
+
+/* Contempoary　Wood　Carving　Lab */
+
+position: absolute;
+width: 194px;
+height: 20px;
+left: 62px;
+top: 158px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 11px;
+line-height: 20px;
+/* identical to box height, or 182% */
+text-align: right;
+
+color: #3B3A39;
+
+
+
+/* Rectangle 11 */
+
+position: absolute;
+width: 48px;
+height: 48px;
+left: 0px;
+top: 134px;
+
+background: #0A0908;
+border-radius: 32.5px;
+
+
+/* 木 */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 12px;
+top: 146px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+border: 1px solid #FFFFFF;
+
+
+/* 底部导航栏 */
+
+position: absolute;
+width: 375px;
+height: 120px;
+left: 0px;
+top: 692px;
+
+
+
+/* 底 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 16px 28px;
+gap: 30px;
+
+position: absolute;
+width: 375px;
+height: 120px;
+left: 0px;
+top: 0px;
+
+background: #FFFFFF;
+
+
+/* 搜索栏 */
+
+width: 314px;
+height: 34px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* 搜索框 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 12px 0px;
+gap: 25px;
+
+position: absolute;
+width: 314px;
+height: 34px;
+left: calc(50% - 314px/2);
+top: calc(50% - 34px/2 - 27px);
+
+/* White */
+background: #FFFFFF;
+/* Gray 5 */
+border: 1px solid #E0E0E0;
+/* DS Small */
+box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.15);
+border-radius: 300px;
+
+
+/* 筛选 */
+
+position: absolute;
+left: 83.87%;
+right: 11.6%;
+top: 21.67%;
+bottom: 65%;
+
+
+
+/* Frame 1324 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 17px;
+height: 16px;
+left: calc(50% - 17px/2 + 135.5px);
+top: calc(50% - 16px/2 - 26px);
+
+
+
+/* Group 74 */
+
+width: 15px;
+height: 6.92px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line 145 */
+
+position: absolute;
+width: 9.23px;
+height: 0px;
+left: 0px;
+top: 4.62px;
+
+border: 1.73077px solid #000000;
+
+
+/* Ellipse 90 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 6.92px;
+height: 6.92px;
+left: 8.08px;
+top: 0px;
+
+/* Black */
+border: 1.73077px solid #000000;
+
+
+/* Group 75 */
+
+width: 15px;
+height: 6.92px;
+
+transform: rotate(-180deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Line 145 */
+
+position: absolute;
+width: 9.23px;
+height: 0px;
+left: 5.77px;
+top: 9.23px;
+
+border: 1.73077px solid #000000;
+transform: rotate(-180deg);
+
+
+/* Ellipse 90 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 6.92px;
+height: 6.92px;
+left: 0px;
+top: 6.92px;
+
+/* Black */
+border: 1.73077px solid #000000;
+transform: rotate(-180deg);
+
+
+/* search */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: calc(50% - 24px/2 - 132px);
+top: calc(50% - 24px/2 - 25px);
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 14.63%;
+top: 12.5%;
+bottom: 14.63%;
+
+background: #323232;
+
+
+/* 没找到想去的地点？点击输入搜索 */
+
+position: absolute;
+width: 150px;
+height: 10px;
+left: calc(50% - 150px/2 - 40px);
+top: calc(50% - 10px/2 - 27px);
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 10px;
+line-height: 100%;
+/* identical to box height, or 10px */
+
+/* Gray 3 */
+color: #828282;
+
+
+
+/* ＨＯＭＥ */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 175px;
+top: 80px;
+
+
+
+/* Home icon */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: calc(50% - 24px/2 - 0.5px);
+top: calc(50% - 24px/2 + 32px);
+
+
+
+/* Vector 4 */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 10.42%;
+bottom: 8.33%;
+
+background: #0A0908;
+border: 1px solid #0A0908;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1.5px solid #0A0908;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 50%;
+bottom: 20.83%;
+
+/* White */
+border: 1.5px solid #FFFFFF;

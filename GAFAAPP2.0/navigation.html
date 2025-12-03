@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GAFA · Current Location</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Jersey+20&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="navigation.css" />
+  </head>
+  <body>
+    <main class="guide-shell">
+      <div class="blob blob-a"></div>
+      <div class="blob blob-b"></div>
+      <div class="blob blob-c"></div>
+      <div class="blob blob-d"></div>
+
+      <header class="guide-header">
+        <button
+          class="back-button"
+          onclick="window.location.href='local.html'"
+          aria-label="返回本地页"
+        >
+          <span class="chevron"></span>
+        </button>
+        <div class="logo">GAFA</div>
+      </header>
+
+      <section class="current-card">
+        <div class="current-icon">
+          <span></span>
+        </div>
+        <div class="current-copy">
+          <p class="label-cn">当前位置</p>
+          <p class="label-en">Current location</p>
+        </div>
+
+        <button class="floor-plan">
+          <span class="map-icon">
+            <span class="bar bar-1"></span>
+            <span class="bar bar-2"></span>
+            <span class="bar bar-3"></span>
+          </span>
+          <span class="floor-text">
+            <strong>楼层分层图</strong>
+            <small>Floor plan</small>
+          </span>
+        </button>
+      </section>
+
+      <section class="map-wrapper">
+        <div class="map-card">
+          <img
+            src="gafamapp.png"
+            alt="GAFA 校园平面图"
+            class="map-img"
+          />
+          <svg
+            class="route-svg"
+            viewBox="0 0 375 320"
+            preserveAspectRatio="none"
+          >
+            <!-- 路线：天桥 -> 竖直向上到 E 栋右侧 -> 再竖直向上到 A 栋（参照图一） -->
+            <path
+              d="M 190 250
+                 L 190 215
+                 L 235 215
+                 L 235 95
+                 L 245 95
+                 L 245 70"
+            />
+            <!-- 起点：天桥（在“天桥”文字正上方一点） -->
+            <circle cx="190" cy="250" r="7" class="node node-start" />
+            <circle cx="190" cy="250" r="13" class="node-shadow" />
+            <!-- 终点：A 栋（略微向右拐） -->
+            <circle cx="245" cy="70" r="7" class="node node-end" />
+            <circle cx="245" cy="70" r="13" class="node-shadow" />
+          </svg>
+        </div>
+      </section>
+
+      <section class="route-sheet">
+        <div class="route-head">
+          <div class="time">
+            <strong>4&nbsp;min</strong>
+            <span>(200m)</span>
+          </div>
+          <p class="hint">天桥到 A 栋</p>
+        </div>
+
+        <ol class="route-steps">
+          <li>
+            <span class="dot"></span>
+            <div>
+              <p>穿过天桥</p>
+              <small>连接主教学楼与实验楼</small>
+            </div>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div>
+              <p>快到达 D 栋时向右前方直走</p>
+              <small>约 200 米</small>
+            </div>
+          </li>
+          <li>
+            <span class="dot"></span>
+            <div>
+              <p>右转抵达 A 栋</p>
+              <small>目标在右手边</small>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <button
+        class="home-fab"
+        onclick="window.location.href='index.html'"
+        aria-label="回到首页"
+      >
+        <span class="home-fab-icon"></span>
+      </button>
+    </main>
+  </body>
+</html>

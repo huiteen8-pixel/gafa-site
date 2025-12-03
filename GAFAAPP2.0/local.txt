@@ -1,0 +1,873 @@
+/* Current location路径图 */
+
+position: relative;
+width: 375px;
+height: 812px;
+
+background: #FFFFFF;
+
+
+/* 主视觉 */
+
+position: absolute;
+width: 375px;
+height: 812px;
+left: 0px;
+top: 0px;
+
+
+
+/* Frame 10 */
+
+position: absolute;
+width: 375px;
+height: 812px;
+left: 0px;
+top: 0px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 0px 0px 24px 24px;
+
+
+/* Ellipse 9 */
+
+position: absolute;
+width: 257px;
+height: 294px;
+left: -88px;
+top: 20px;
+
+background: rgba(180, 242, 225, 0.81);
+filter: blur(50px);
+
+
+/* Ellipse 10 */
+
+position: absolute;
+width: 204px;
+height: 548px;
+left: -208px;
+top: 276px;
+
+background: rgba(250, 145, 145, 0.6);
+filter: blur(50px);
+transform: rotate(149.7deg);
+
+
+/* Ellipse 11 */
+
+position: absolute;
+width: 392px;
+height: 532px;
+left: 52px;
+top: 48px;
+
+background: rgba(255, 233, 197, 0.61);
+filter: blur(45px);
+transform: rotate(28.27deg);
+
+
+/* Ellipse 12 */
+
+position: absolute;
+width: 86.9px;
+height: 86.9px;
+left: 224px;
+top: 113px;
+
+background: #FFE9C5;
+filter: blur(45px);
+
+
+/* visa 1 */
+
+position: absolute;
+width: 64px;
+height: 64px;
+left: 240px;
+top: 6.05px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* GAFA */
+
+position: absolute;
+width: 44px;
+height: 20px;
+left: 311px;
+top: 28px;
+
+font-family: 'Jersey 20';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 20px;
+/* identical to box height, or 83% */
+
+color: #000000;
+
+
+
+/* Frame 1461 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 110px;
+
+position: absolute;
+width: 80px;
+height: 32px;
+left: 19px;
+top: 97px;
+
+
+
+/* Home icon */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 176px;
+top: 775px;
+
+
+
+/* Vector 4 */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.33%;
+bottom: 10.42%;
+
+background: #0A0908;
+border: 1px solid #0A0908;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1.5px solid #0A0908;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 50%;
+bottom: 20.83%;
+
+/* White */
+border: 1.5px solid #FFFFFF;
+
+
+/* arrow-down */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 24px;
+top: 24px;
+
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* Group 4 */
+
+position: absolute;
+width: 14px;
+height: 18.29px;
+left: 2.86px;
+top: 5px;
+
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.9%;
+right: 88.1%;
+top: 50%;
+bottom: -26.19%;
+
+border: 3px solid #000000;
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.9%;
+right: 29.76%;
+top: 20.83%;
+bottom: 50%;
+
+border: 3px solid #000000;
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* design research */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8px 16px;
+gap: 8px;
+
+position: absolute;
+width: 203px;
+height: 31px;
+left: 18px;
+top: 508px;
+
+background: #FFFFFF;
+/* DS Small */
+box-shadow: 3px 3px 8px rgba(0, 0, 0, 0.15);
+border-radius: 100px;
+
+
+/* Where do you want to go? */
+
+width: 174px;
+height: 13px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 13px;
+line-height: 100%;
+/* identical to box height, or 13px */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* 选择你想去的楼栋 */
+
+position: absolute;
+width: 174px;
+height: 20px;
+left: 34px;
+top: 550px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 11px;
+line-height: 20px;
+/* identical to box height, or 182% */
+
+color: #000000;
+
+
+
+/* Group 530 */
+
+position: absolute;
+width: 292px;
+height: 138.04px;
+left: 39px;
+top: 580px;
+
+
+
+/* Ellipse 94 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 114px;
+top: 658.04px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* Ellipse 97 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 191px;
+top: 658.04px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* Ellipse 96 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 268.71px;
+top: 580px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* Ellipse 98 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 271px;
+top: 658.04px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* Ellipse 91 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 39.71px;
+top: 580px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* Ellipse 92 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 39px;
+top: 658.04px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* D */
+
+position: absolute;
+width: 24px;
+height: 20px;
+left: 289.71px;
+top: 597px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 20px;
+/* identical to box height, or 62% */
+
+color: #3D3D3D;
+
+
+
+/* Y */
+
+position: absolute;
+width: 24px;
+height: 20px;
+left: 289px;
+top: 676.04px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 20px;
+/* identical to box height, or 62% */
+
+color: #3D3D3D;
+
+
+
+/* J */
+
+position: absolute;
+width: 19px;
+height: 20px;
+left: 210px;
+top: 674.04px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 20px;
+/* identical to box height, or 62% */
+
+color: #3D3D3D;
+
+
+
+/* F */
+
+position: absolute;
+width: 19px;
+height: 20px;
+left: 135px;
+top: 674.04px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 20px;
+/* identical to box height, or 62% */
+
+color: #3D3D3D;
+
+
+
+/* E */
+
+position: absolute;
+width: 20px;
+height: 20px;
+left: 59px;
+top: 674.04px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 20px;
+/* identical to box height, or 62% */
+
+color: #3D3D3D;
+
+
+
+/* Frame 1477 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 39.71px;
+top: 580px;
+
+
+
+/* Ellipse 99 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* A */
+
+position: absolute;
+width: 24px;
+height: 20px;
+left: 18px;
+top: 17px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 20px;
+/* identical to box height, or 62% */
+
+color: #3D3D3D;
+
+
+
+/* A栋 */
+
+position: absolute;
+width: 18px;
+height: 20px;
+left: 21px;
+top: 37px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 20px;
+/* identical to box height, or 200% */
+
+color: #6C6B6B;
+
+
+
+/* E栋 */
+
+position: absolute;
+width: 17px;
+height: 20px;
+left: 60px;
+top: 696.04px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 20px;
+/* identical to box height, or 200% */
+
+color: #6C6B6B;
+
+
+
+/* F栋 */
+
+position: absolute;
+width: 16px;
+height: 20px;
+left: 136px;
+top: 696.04px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 20px;
+/* identical to box height, or 200% */
+
+color: #6C6B6B;
+
+
+
+/* J栋 */
+
+position: absolute;
+width: 16px;
+height: 20px;
+left: 212px;
+top: 696.04px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 20px;
+/* identical to box height, or 200% */
+
+color: #6C6B6B;
+
+
+
+/* Y栋 */
+
+position: absolute;
+width: 17px;
+height: 20px;
+left: 292px;
+top: 696.04px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 20px;
+/* identical to box height, or 200% */
+
+color: #6C6B6B;
+
+
+
+/* Frame 1478 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 114.71px;
+top: 580px;
+
+
+
+/* Ellipse 93 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* B */
+
+position: absolute;
+width: 22px;
+height: 20px;
+left: 20px;
+top: 17px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 20px;
+/* identical to box height, or 62% */
+
+color: #3D3D3D;
+
+
+
+/* B栋 */
+
+position: absolute;
+width: 17px;
+height: 20px;
+left: 22px;
+top: 37px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 20px;
+/* identical to box height, or 200% */
+
+color: #6C6B6B;
+
+
+
+/* Frame 1479 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 191.71px;
+top: 580px;
+
+
+
+/* Ellipse 95 */
+
+position: absolute;
+width: 60px;
+height: 60px;
+left: 0px;
+top: 0px;
+
+background: #FFFFFF;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+
+
+/* C */
+
+position: absolute;
+width: 25px;
+height: 20px;
+left: 17px;
+top: 17px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 32px;
+line-height: 20px;
+/* identical to box height, or 62% */
+
+color: #3D3D3D;
+
+
+
+/* C栋 */
+
+position: absolute;
+width: 18px;
+height: 20px;
+left: 21px;
+top: 37px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 20px;
+/* identical to box height, or 200% */
+
+color: #6C6B6B;
+
+
+
+/* D栋 */
+
+position: absolute;
+width: 18px;
+height: 20px;
+left: 290.71px;
+top: 617px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 10px;
+line-height: 20px;
+/* identical to box height, or 200% */
+
+color: #6C6B6B;
+
+
+
+/* 当前位置 */
+
+position: absolute;
+width: 138px;
+height: 52px;
+left: 31px;
+top: 85px;
+
+
+
+/* Group 3 */
+
+position: absolute;
+width: 52px;
+height: 52px;
+left: 31px;
+top: 85px;
+
+filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+
+
+/* Ellipse 2 */
+
+position: absolute;
+width: 52px;
+height: 52px;
+left: 31px;
+top: 85px;
+
+/* Black */
+background: #000000;
+opacity: 0.1;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.08);
+
+
+/* Vector */
+
+position: absolute;
+left: 12%;
+right: 81.6%;
+top: 12.07%;
+bottom: 84.61%;
+
+/* Black */
+background: #000000;
+
+
+/* 当前位置 */
+
+position: absolute;
+width: 79px;
+height: 15px;
+left: 90px;
+top: 102px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 10px;
+line-height: 15px;
+/* identical to box height */
+
+/* Black */
+color: #000000;
+
+
+
+/* Current location */
+
+position: absolute;
+width: 72px;
+height: 9px;
+left: 90px;
+top: 117px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 8px;
+line-height: 12px;
+
+color: #000000;
+
+opacity: 0.5;
+
+
+/* 广美平面地图1 4 */
+
+position: absolute;
+visibility: hidden;
+width: 336px;
+height: 264px;
+left: 26px;
+top: 166px;
+
+background: url(广美平面地图1);
+
+
+/* 广美平面地图3 1 */
+
+position: absolute;
+width: 395px;
+height: 299px;
+left: -13px;
+top: 175px;
+
+background: url(广美平面地图3.png);
+filter: drop-shadow(0px 9px 27.9px rgba(0, 0, 0, 0.25));
+
+
+/* Group 533 */
+
+position: absolute;
+width: 13px;
+height: 15px;
+left: 181px;
+top: 413px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 48.27%;
+right: 48.27%;
+top: 50.86%;
+bottom: 47.29%;
+
+/* Black */
+background: #000000;

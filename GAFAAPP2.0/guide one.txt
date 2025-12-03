@@ -1,0 +1,782 @@
+/* Current location路径图 */
+
+position: relative;
+width: 375px;
+height: 812px;
+
+background: #FFFFFF;
+
+
+/* 主视觉 */
+
+position: absolute;
+width: 375px;
+height: 812px;
+left: 0px;
+top: 0px;
+
+
+
+/* Frame 10 */
+
+position: absolute;
+width: 375px;
+height: 812px;
+left: 0px;
+top: 0px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 0px 0px 24px 24px;
+
+
+/* Ellipse 9 */
+
+position: absolute;
+width: 257px;
+height: 294px;
+left: -88px;
+top: 20px;
+
+background: rgba(180, 242, 225, 0.81);
+filter: blur(50px);
+
+
+/* Ellipse 10 */
+
+position: absolute;
+width: 204px;
+height: 548px;
+left: -208px;
+top: 276px;
+
+background: rgba(250, 145, 145, 0.6);
+filter: blur(50px);
+transform: rotate(149.7deg);
+
+
+/* Ellipse 11 */
+
+position: absolute;
+width: 392px;
+height: 532px;
+left: 52px;
+top: 48px;
+
+background: rgba(255, 233, 197, 0.61);
+filter: blur(45px);
+transform: rotate(28.27deg);
+
+
+/* Ellipse 12 */
+
+position: absolute;
+width: 86.9px;
+height: 86.9px;
+left: 224px;
+top: 113px;
+
+background: #FFE9C5;
+filter: blur(45px);
+
+
+/* visa 1 */
+
+position: absolute;
+width: 64px;
+height: 64px;
+left: 240px;
+top: 6.05px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* GAFA */
+
+position: absolute;
+width: 44px;
+height: 20px;
+left: 311px;
+top: 28px;
+
+font-family: 'Jersey 20';
+font-style: normal;
+font-weight: 400;
+font-size: 24px;
+line-height: 20px;
+/* identical to box height, or 83% */
+
+color: #000000;
+
+
+
+/* Frame 1461 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 110px;
+
+position: absolute;
+width: 80px;
+height: 32px;
+left: 19px;
+top: 97px;
+
+
+
+/* Home icon */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 176px;
+top: 775px;
+
+
+
+/* Vector 4 */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.33%;
+bottom: 10.42%;
+
+background: #0A0908;
+border: 1px solid #0A0908;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1.5px solid #0A0908;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 50%;
+bottom: 20.83%;
+
+/* White */
+border: 1.5px solid #FFFFFF;
+
+
+/* arrow-down */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 24px;
+top: 24px;
+
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* Group 4 */
+
+position: absolute;
+width: 14px;
+height: 18.29px;
+left: 2.86px;
+top: 5px;
+
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.9%;
+right: 88.1%;
+top: 50%;
+bottom: -26.19%;
+
+border: 3px solid #000000;
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 11.9%;
+right: 29.76%;
+top: 20.83%;
+bottom: 50%;
+
+border: 3px solid #000000;
+transform: matrix(0, -1, -1, 0, 0, 0);
+
+
+/* 广美平面地图6 1 */
+
+position: absolute;
+width: 405px;
+height: 307px;
+left: -22px;
+top: 208px;
+
+background: url(广美平面地图6.png);
+filter: drop-shadow(0px 4px 38.4px rgba(0, 0, 0, 0.25));
+
+
+/* 楼层分层图 */
+
+position: absolute;
+width: 65px;
+height: 57px;
+left: 278px;
+top: 80px;
+
+
+
+/* TopNavigation */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+position: absolute;
+width: 65px;
+height: 57px;
+right: 32px;
+top: 80px;
+
+opacity: 0.82;
+filter: drop-shadow(0px 0px 16px rgba(0, 0, 0, 0.08));
+
+
+/* Map */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+width: 65px;
+height: 62px;
+
+background: #E6E6E6;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+border-radius: 12px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* 楼层分层图 Floor plan */
+
+position: absolute;
+width: 50px;
+height: 20px;
+left: 285px;
+top: 110px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 700;
+font-size: 10px;
+line-height: 9px;
+/* or 90% */
+text-align: center;
+
+color: #000000;
+
+
+
+/* icnMap */
+
+position: absolute;
+width: 20px;
+height: 20px;
+left: 301px;
+top: 80px;
+
+
+
+/* icnMap */
+
+position: absolute;
+width: 17px;
+height: 17px;
+left: 0.5px;
+top: 5.5px;
+
+background: #000000;
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 5px;
+height: 17.47px;
+left: 0.26px;
+top: 5.5px;
+
+background: #D9D9D9;
+transform: rotate(90deg);
+
+
+/* Rectangle 3 */
+
+position: absolute;
+width: 5px;
+height: 17.47px;
+left: 0.26px;
+top: 17.5px;
+
+background: #FFFFFF;
+transform: rotate(90deg);
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 5px;
+height: 17.47px;
+left: 0.26px;
+top: 11.5px;
+
+background: #D9D9D9;
+transform: rotate(-90deg);
+
+
+/* 当前位置 */
+
+position: absolute;
+width: 138px;
+height: 52px;
+left: 31px;
+top: 85px;
+
+
+
+/* Group 3 */
+
+position: absolute;
+width: 52px;
+height: 52px;
+left: 31px;
+top: 85px;
+
+filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+
+
+/* Ellipse 2 */
+
+position: absolute;
+width: 52px;
+height: 52px;
+left: 31px;
+top: 85px;
+
+/* Black */
+background: #000000;
+opacity: 0.1;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.08);
+
+
+/* Vector */
+
+position: absolute;
+left: 12%;
+right: 81.6%;
+top: 12.07%;
+bottom: 84.61%;
+
+/* Black */
+background: #000000;
+
+
+/* 当前位置 */
+
+position: absolute;
+width: 79px;
+height: 15px;
+left: 90px;
+top: 102px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 10px;
+line-height: 15px;
+/* identical to box height */
+
+/* Black */
+color: #000000;
+
+
+
+/* Current location */
+
+position: absolute;
+width: 72px;
+height: 9px;
+left: 90px;
+top: 117px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 6px;
+line-height: 9px;
+/* identical to box height */
+
+color: #000000;
+
+opacity: 0.5;
+
+
+/* Group 528 */
+
+position: absolute;
+width: 376px;
+height: 155px;
+left: -2px;
+top: 661px;
+
+
+
+/* Rectangle 1898 */
+
+position: absolute;
+width: 373px;
+height: 155px;
+left: calc(50% - 373px/2);
+top: 661px;
+
+background: #FAFAFA;
+box-shadow: 0px 4px 211.2px rgba(0, 0, 0, 0.21);
+border-radius: 45px 45px 0px 0px;
+
+
+/* Vector 5 */
+
+position: absolute;
+width: 375.75px;
+height: 0px;
+left: -2px;
+top: 748px;
+
+opacity: 0.1;
+/* Black */
+border: 1px solid #000000;
+transform: rotate(-0.15deg);
+
+
+/* 天桥到A栋 */
+
+position: absolute;
+width: 59.4px;
+height: 18px;
+left: 277px;
+top: 694px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 18px;
+/* identical to box height */
+
+/* Black */
+color: #000000;
+
+opacity: 0.5;
+
+
+/* Frame 11 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 10px;
+
+position: absolute;
+width: 167.78px;
+height: 26px;
+left: 39px;
+top: 684px;
+
+border-radius: 45px 45px 0px 0px;
+
+
+/* 4 min */
+
+width: 50px;
+height: 26px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 600;
+font-size: 17px;
+line-height: 26px;
+/* identical to box height */
+
+/* Black */
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* (500m) */
+
+width: 68px;
+height: 26px;
+
+font-family: 'Poppins';
+font-style: normal;
+font-weight: 500;
+font-size: 17px;
+line-height: 26px;
+/* identical to box height */
+
+/* Black */
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group 527 */
+
+position: absolute;
+width: 293.51px;
+height: 54.01px;
+left: 39px;
+top: 702px;
+
+
+
+/* Vector 6 */
+
+position: absolute;
+width: 243.51px;
+height: 0px;
+left: 89px;
+top: 729px;
+
+opacity: 0.2;
+/* Black */
+border: 6px solid #000000;
+
+
+/* Vector 7 */
+
+position: absolute;
+width: 29.7px;
+height: 0px;
+left: 39px;
+top: 729px;
+
+/* Black */
+border: 6px solid #000000;
+
+
+/* Frame 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 8.4376px 12.6564px 8.4376px 4.2188px;
+gap: 8.44px;
+
+position: absolute;
+width: 53.46px;
+height: 54.01px;
+left: 52.86px;
+top: 702px;
+
+border-radius: 45px 45px 42.188px 42.188px;
+
+
+/* Vector */
+
+width: 26.26px;
+height: 26.25px;
+
+/* Black */
+background: #000000;
+border: 4.76436px solid #FFFFFF;
+transform: rotate(135deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Home icon */
+
+position: absolute;
+width: 24px;
+height: 24px;
+left: 176px;
+top: 775px;
+
+
+
+/* Vector 4 */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.33%;
+bottom: 10.42%;
+
+background: #0A0908;
+border: 1px solid #0A0908;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 1.5px solid #0A0908;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.5%;
+right: 37.5%;
+top: 50%;
+bottom: 20.83%;
+
+/* White */
+border: 1.5px solid #FFFFFF;
+
+
+/* Group 532 */
+
+position: absolute;
+width: 19px;
+height: 19px;
+left: 176px;
+top: 449px;
+
+
+
+/* Ellipse 3 */
+
+position: absolute;
+width: 19px;
+height: 19px;
+left: 176px;
+top: 449px;
+
+/* Black */
+background: #000000;
+opacity: 0.1;
+box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.08);
+
+
+/* Vector */
+
+position: absolute;
+left: 47.73%;
+right: 48.8%;
+top: 55.54%;
+bottom: 42.61%;
+
+/* Black */
+background: #000000;
+
+
+/* Group 529 */
+
+position: absolute;
+width: 19px;
+height: 19px;
+left: 257px;
+top: 253px;
+
+
+
+/* Ellipse 1 */
+
+position: absolute;
+width: 19px;
+height: 19px;
+left: 257px;
+top: 253px;
+
+/* Black */
+background: #000000;
+opacity: 0.3;
+
+
+/* Ellipse 2 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 10px;
+height: 10px;
+left: 261.5px;
+top: 257.5px;
+
+/* Black */
+background: #000000;
+/* White */
+border: 3px solid #FFFFFF;
+/* Indicator */
+box-shadow: 0px 0px 50px #000000;
+
+
+/* Vector 1 */
+
+position: absolute;
+width: 72px;
+height: 187px;
+left: 188px;
+top: 266px;
+
+border: 3px solid #000000;
+box-shadow: 9px 10px 3.7px rgba(0, 0, 0, 0.3);
+border-radius: 10px;
+transform: rotate(180deg);

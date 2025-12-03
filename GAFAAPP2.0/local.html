@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GAFA · Local Guide</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jersey+20&family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="local.css" />
+  </head>
+  <body>
+    <main class="local-shell">
+      <div class="blob blob-a"></div>
+      <div class="blob blob-b"></div>
+      <div class="blob blob-c"></div>
+      <div class="blob blob-d"></div>
+
+      <header class="local-header">
+        <button
+          class="back-button"
+          onclick="window.location.href='index.html'"
+          aria-label="返回首页"
+        >
+          <span class="chevron"></span>
+        </button>
+        <div class="logo">GAFA</div>
+      </header>
+
+      <section class="current-card">
+        <div class="current-icon">
+          <span></span>
+        </div>
+        <div class="current-copy">
+          <p class="label-cn">当前位置</p>
+          <p class="label-en">Current location</p>
+        </div>
+      </section>
+
+      <section class="map-wrapper">
+        <div class="map-card">
+          <img src="gafamapp.png" alt="校园平面图" />
+          <div class="map-marker marker-bridge">
+            <span></span>
+            <label>天桥</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="pill hero-pill">Where do you want to go?</section>
+      <p class="sub-label">选择你想去的楼栋</p>
+
+      <section class="building-grid">
+        <article
+          class="building-dot"
+          onclick="window.location.href='navigation.html'"
+        >
+          <span class="letter">A</span>
+          <small>A栋</small>
+        </article>
+        <article class="building-dot">
+          <span class="letter">B</span>
+          <small>B栋</small>
+        </article>
+        <article class="building-dot">
+          <span class="letter">C</span>
+          <small>C栋</small>
+        </article>
+        <article class="building-dot">
+          <span class="letter">D</span>
+          <small>D栋</small>
+        </article>
+        <article class="building-dot">
+          <span class="letter">E</span>
+          <small>E栋</small>
+        </article>
+        <article class="building-dot">
+          <span class="letter">F</span>
+          <small>F栋</small>
+        </article>
+        <article class="building-dot">
+          <span class="letter">J</span>
+          <small>J栋</small>
+        </article>
+        <article class="building-dot">
+          <span class="letter">Y</span>
+          <small>Y栋</small>
+        </article>
+      </section>
+
+      <button
+        class="home-fab"
+        onclick="window.location.href='index.html'"
+        aria-label="回到主页"
+      >
+        <span class="home-fab-icon"></span>
+      </button>
+    </main>
+  </body>
+</html>
+
+
